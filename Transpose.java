@@ -7,10 +7,6 @@ public class Transpose {
             for (int j = 0; j < arr[i].length; j++) {
                 transposedArrary[j][i] = arr[i][j];
 
-            }
-        }
-        for (int i = 0; i < transposedArrary.length; i++) {
-            for (int j = 0; j < transposedArrary[i].length; j++) {
                 System.out.print(transposedArrary[i][j] + " ");
             }
             System.out.println();
