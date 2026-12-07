@@ -8,13 +8,7 @@ public class addMatrix {
             for (int j = 0; j < matrixA[0].length; j++) {
                 matrixSum[i][j] = matrixA[i][j] + matrixB[i][j];
 
-            }
-        }
-
-        for (int i = 0; i < matrixSum.length; i++) {
-            for (int j = 0; j < matrixSum[0].length; j++) {
                 System.out.print(matrixSum[i][j] + " ");
-
             }
             System.out.println();
         }
