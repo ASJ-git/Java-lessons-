@@ -13,9 +13,10 @@ public class addMatrix {
 
         for (int i = 0; i < matrixSum.length; i++) {
             for (int j = 0; j < matrixSum[0].length; j++) {
-                System.out.println(matrixSum[i][j]);
+                System.out.print(matrixSum[i][j] + " ");
 
             }
+            System.out.println();
         }
 
     }
