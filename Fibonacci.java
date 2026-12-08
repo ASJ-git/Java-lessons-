@@ -6,7 +6,7 @@ public class Fibonacci {
 
         int n = 10;
         for (int i = 0; i < n; i++) {
-            System.out.println(a + "");
+            System.out.print(a + " ");
 
             int temp = b;
             b = a + b;
