@@ -9,7 +9,7 @@ public class Fibonacci2 {
         System.out.print("Enter second term: ");
         int b = input.nextInt();
         System.out.print("Enter the numbeer of terms: ");
-        int n = input.nextInt();
+        int n = Math.max(input.nextInt(), 3);
 
         for (int i = 0; i < n; i++) {
             System.out.print(a + " ");
