@@ -8,8 +8,6 @@ public class Fibonacci {
         for (int i = 0; i < n; i++) {
             System.out.println(a + "");
 
-            // [a, b] = [b, a+b]
-
             int temp = b;
             b = a + b;
             a = temp;
