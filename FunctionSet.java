@@ -9,12 +9,9 @@ public class FunctionSet {
             if (x > 5) {
                 value = Math.pow(x, 3) + (5 * x);
                 System.out.println(value);
-
-            } else if (x == 5) { 
-                
+            } else if (x == 5) {
                 value = Math.pow(x, 4) - (5 * x);
                 System.out.println(value);
-
             } else {
                 value = -Math.pow(x, 3) - (5 * x);
                 System.out.println(value);
