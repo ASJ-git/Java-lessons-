@@ -1,4 +1,4 @@
-public class squareMatrix {
+public class SquareMatrix {
     public static void main(String[] args) {
         int[] squareMatrix[] = new int[3][3];
 
