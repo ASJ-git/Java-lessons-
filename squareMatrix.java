@@ -7,7 +7,6 @@ public class SquareMatrix {
                 squareMatrix[i][j] = (i + 1) * (j + 1);
                 System.out.print(squareMatrix[i][j] + " ");
             }
-            
             System.out.println();
         }
     }
