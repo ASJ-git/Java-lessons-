@@ -11,7 +11,6 @@ public class Add {
 
 
         int sum = firstNumber + secondNumber;
-
         System.out.println("The sum is " + sum);
 
         input.close();
