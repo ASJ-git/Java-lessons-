@@ -15,6 +15,5 @@ public class Trace {
         }
         System.out.println(trace);
         System.out.println(productOfDiagonals);
-
     }
 }
