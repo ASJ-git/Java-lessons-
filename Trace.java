@@ -14,6 +14,7 @@ public class Trace {
             }
         }
         System.out.println(trace);
+        // for a diagonal matrix its determinant is its productOfS
         System.out.println(productOfDiagonals);
     }
 }
