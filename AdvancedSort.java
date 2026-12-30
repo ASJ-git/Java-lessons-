@@ -1,4 +1,4 @@
-     public static void main(String[] args) {
+      void main(String[] args) {
         int numbers[] = { 4, 2, 5, 1, 7 };
 
         boolean sorted = true;
