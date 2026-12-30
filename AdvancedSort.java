@@ -1,5 +1,4 @@
-public class AdvancedSort {
-    public static void main(String[] args) {
+     public static void main(String[] args) {
         int numbers[] = { 4, 2, 5, 1, 7 };
 
         boolean sorted = true;
@@ -20,4 +19,4 @@ public class AdvancedSort {
             System.out.println(numbers[i]);
         }
     }
-}
+
