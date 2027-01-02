@@ -2,7 +2,6 @@ public class AdvancedSort {
     public static void main(String[] args) {
         int numbers[] = { 4, 2, 5, 1, 7 };
         boolean sorted = true;
-
         while (sorted) {
             sorted = false;
             for (int j = 0; j < numbers.length - 1; j++) {
