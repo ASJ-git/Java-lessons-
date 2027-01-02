@@ -1,7 +1,6 @@
 public class AdvancedSort {
     public static void main(String[] args) {
         int numbers[] = { 4, 2, 5, 1, 7 };
-
         boolean sorted = true;
 
         while (sorted) {
